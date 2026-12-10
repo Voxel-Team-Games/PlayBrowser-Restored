@@ -1,0 +1,21 @@
+# Build
+build/
+dist/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Compiled binaries
+*.elf
+*.iso
+*.pkg
+*.self
+*.o
+*.a
+
+# Temporary files
+*.log
+*.tmp
